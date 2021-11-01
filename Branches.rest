@@ -4,3 +4,9 @@ tcp_authopt
 * RFC5925 implementation
 * Link: https://github.com/cdleonard/linux/commits/tcp_authopt
 * Upstream post: https://lore.kernel.org/netdev/cover.1632240523.git.cdleonard@gmail.com/
+
+nettest-fcnal
+-------------
+* Improvements to selftests/net/fcnal-test.sh
+* Partially reviewed, partially rejected
+* Post: https://lore.kernel.org/netdev/cover.1633520807.git.cdleonard@gmail.com/
